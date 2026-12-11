@@ -253,7 +253,8 @@ DTSTART;TZID=Asia/Shanghai:20261224T180000
 DTEND;TZID=Asia/Shanghai:20261224T200000
 SUMMARY:公卫学院 LAgirl 演出
 LOCATION:公卫学院
-DESCRIPTION:12月24日（周四）18:00 公卫学院 LAgirl 演出。开始时间按惯例「一般下午6点」经你确认后写死；结束时间 20:00 为预留占位，实际时长待确认。地点仅知公卫学院，具体楼/厅待补。
+DESCRIPTION:12月24日（周四）18:00 公卫学院 LAgirl 演出。开始时间按惯例「一般下午6点」经你确认后写死；结束时间 20:0
+ 0 为预留占位，实际时长待确认。地点仅知公卫学院，具体楼/厅待补。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
@@ -272,7 +273,8 @@ DTSTART;TZID=Asia/Shanghai:20261210T110000
 DTEND;TZID=Asia/Shanghai:20261210T112000
 SUMMARY:高材生面试
 LOCATION:线上·飞书会议
-DESCRIPTION:12月10日（周四）11:00-11:20 高材生面试，线上进行。会议链接：https://vc.feishu.cn/j/968975518
+DESCRIPTION:12月10日（周四）11:00-11:20 高材生面试，线上进行。会议链接：https://vc.feishu.cn/j/96
+ 8975518
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
@@ -291,7 +293,8 @@ DTSTART;TZID=Asia/Shanghai:20261211T120000
 DTEND;TZID=Asia/Shanghai:20261211T170000
 SUMMARY:南浔实习
 LOCATION:南浔
-DESCRIPTION:12月11日（周五）12:00-17:00 南浔实习。注意：17:00 结束后需跨市赶往杭州紫金港（云峰），18:00 有十佳歌手决赛演出，南浔实习到紫金港时间紧张。
+DESCRIPTION:12月11日（周五）12:00-17:00 南浔实习。注意：17:00 结束后需跨市赶往杭州紫金港（云峰），18:00 有十佳
+ 歌手决赛演出，路上时间紧张。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT40M
@@ -305,7 +308,8 @@ DTSTART;TZID=Asia/Shanghai:20261211T180000
 DTEND;TZID=Asia/Shanghai:20261211T200000
 SUMMARY:云峰十佳歌手大赛决赛演出
 LOCATION:浙江大学紫金港校区·云峰
-DESCRIPTION:12月11日（周五）18:00 云峰十佳歌手大赛决赛演出，地点：浙江大学紫金港校区·云峰。结束时间 20:00 为预留占位，actual 时长待确认。前一段为南浔实习（12:00-17:00，湖州南浔），17:00 结束后需跨市赶往杭州紫金港，时间紧张。
+DESCRIPTION:12月11日（周五）18:00 云峰十佳歌手大赛决赛演出，地点：浙江大学紫金港校区·云峰。结束时间 20:00 为预留占位，实
+ 际时长待确认。前一段为南浔实习（12:00-17:00，湖州南浔），17:00 结束后需跨市赶往杭州紫金港，时间紧张。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
