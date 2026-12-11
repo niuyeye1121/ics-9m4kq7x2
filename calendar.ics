@@ -291,7 +291,7 @@ DTSTART;TZID=Asia/Shanghai:20261211T120000
 DTEND;TZID=Asia/Shanghai:20261211T170000
 SUMMARY:南浔实习
 LOCATION:南浔
-DESCRIPTION:12月11日（周五）12:00-17:00 南浔实习。注意：17:00 结束后需跨市赶往杭州紫金港（云峰），18:00 有十佳歌手决赛演出，路上时间紧张。
+DESCRIPTION:12月11日（周五）12:00-17:00 南浔实习。注意：17:00 结束后需跨市赶往杭州紫金港（云峰），18:00 有十佳歌手决赛演出，南浔实习到紫金港时间紧张。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT40M
@@ -305,7 +305,7 @@ DTSTART;TZID=Asia/Shanghai:20261211T180000
 DTEND;TZID=Asia/Shanghai:20261211T200000
 SUMMARY:云峰十佳歌手大赛决赛演出
 LOCATION:浙江大学紫金港校区·云峰
-DESCRIPTION:12月11日（周五）18:00 云峰十佳歌手大赛决赛演出，地点：浙江大学紫金港校区·云峰。结束时间 20:00 为预留占位，实际时长待确认。前一段为南浔实习（12:00-17:00，湖州南浔），17:00 结束后需跨市赶往杭州紫金港，时间紧张。
+DESCRIPTION:12月11日（周五）18:00 云峰十佳歌手大赛决赛演出，地点：浙江大学紫金港校区·云峰。结束时间 20:00 为预留占位，actual 时长待确认。前一段为南浔实习（12:00-17:00，湖州南浔），17:00 结束后需跨市赶往杭州紫金港，时间紧张。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
@@ -333,6 +333,20 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:明天 带小猫去体检（全天）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hotstage-rehearsal-20261212@dsbot
+DTSTAMP:20261211T070000Z
+DTSTART;TZID=Asia/Shanghai:20261212T174000
+DTEND;TZID=Asia/Shanghai:20261212T180000
+SUMMARY:热场表演彩排
+LOCATION:紫金港校区成均苑3幢（创B大楼）106演播厅
+DESCRIPTION:12月12日（周六）17:40-18:00 热场表演彩排。音量等需求现场跟工作人员沟通。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT40M
+DESCRIPTION:40分钟后：热场表演彩排（成均苑3幢106演播厅）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
