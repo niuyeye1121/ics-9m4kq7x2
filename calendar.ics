@@ -346,7 +346,8 @@ DTSTART;TZID=Asia/Shanghai:20261215T083000
 DTEND;TZID=Asia/Shanghai:20261215T130000
 SUMMARY:西湖区三墩镇人大代表选举投票
 LOCATION:紫金港校区第27投票点（农学院）·农生环组团A座学院一楼大厅
-DESCRIPTION:12月15日（周二）8:30-13:00 西湖区三墩镇人大代表选举投票，地点：紫金港校区第27投票点（农学院），设在农生环组团A座学院一楼大厅。候选人情况介绍已张贴在学院A座一楼公告栏。敬请准时参加。
+DESCRIPTION:12月15日（周二）8:30-13:00 西湖区三墩镇人大代表选举投票，地点：紫金港校区第27投票点（农学院），设在农生环组团
+ A座学院一楼大厅。候选人情况介绍已张贴在学院A座一楼公告栏。敬请准时参加。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
@@ -356,6 +357,42 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT40M
 DESCRIPTION:40分钟后：人大代表选举投票（农学院A座一楼大厅）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ruralrevival-rehearsal-20261221@dsbot
+DTSTAMP:20261214T053540Z
+DTSTART;TZID=Asia/Shanghai:20261221T090000
+DTEND;TZID=Asia/Shanghai:20261221T110000
+SUMMARY:乡村振兴大赛闭幕式彩排（开场舞）
+LOCATION:浙江大学紫金港校区求是大讲堂
+DESCRIPTION:12月21日（周一）上午彩排，为当天 14:30 闭幕式开场舞做准备。原文仅提到「当天上午要彩排」，具体时段未定，09:00-
+ 11:00 为预留占位·待补。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT40M
+DESCRIPTION:40分钟后：乡村振兴闭幕式开场舞彩排（求是大讲堂）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ruralrevival-closing-20261221@dsbot
+DTSTAMP:20261214T053540Z
+DTSTART;TZID=Asia/Shanghai:20261221T143000
+DTEND;TZID=Asia/Shanghai:20261221T160000
+SUMMARY:第六届全国大学生乡村振兴大赛闭幕式（开场舞）
+LOCATION:浙江大学紫金港校区求是大讲堂
+DESCRIPTION:12月21日（周一）14:30 左右 第六届全国大学生乡村振兴大赛闭幕式开场舞。主办：浙江大学、中国青年创业就业基金会。开始时
+ 间为原文「下午14:30左右」，结束时间 16:00 为预留占位·待补。酬金：整个节目 1200 元，妆造可申请额外报销。队形将按实际参与人数调整，
+ 已接龙报名。当天上午另有彩排（见另一条）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 14:30：乡村振兴大赛闭幕式开场舞（求是大讲堂）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT40M
+DESCRIPTION:40分钟后：乡村振兴大赛闭幕式开场舞
 END:VALARM
 END:VEVENT
 END:VCALENDAR
