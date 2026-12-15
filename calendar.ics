@@ -464,4 +464,58 @@ TRIGGER:PT9H
 DESCRIPTION:今天截止：周三课程组长汇总 ppt 与论文发布到钉钉
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:buy-program-costume-reminder-20261215@dsbot
+DTSTAMP:20261215T083100Z
+DTSTART;TZID=Asia/Shanghai:20261215T230000
+DTEND;TZID=Asia/Shanghai:20261215T231000
+SUMMARY:提醒：购买节目服装
+DESCRIPTION:今晚 23:00 提醒购买节目服装（用户原话：今晚11点提醒我购
+ 买节目服装）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:现在提醒：购买节目服装
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:agri-gala-review-20261221@dsbot
+DTSTAMP:20261215T083100Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261225
+SUMMARY:占位·农学院新年晚会三审（可选 12.21-12.24）
+LOCATION:农学院A110报告厅
+DESCRIPTION:农学院新年晚会三审可选日期 2026-12-21 至 12-24，
+ 地点农学院A110报告厅。具体时段待在在线表格选
+ 择后原地修改。要求：以贴近节目最终呈现效果的形
+ 式三审；需带完整服装、道具，可自行决定是否化妆；
+ 如配有音/视频，提前两天（相对于所填时段）发至 
+ 1982787353@qq.com；问题联系对应工作人员（参照二
+ 审对接名单）或私戳通知人。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天起为农学院新年晚会三审可选日期（12.21-12.24）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:agri-gala-review-20261228@dsbot
+DTSTAMP:20261215T083100Z
+DTSTART:VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:占位·农学院新年晚会三审（可选 12.28-12.30）
+LOCATION:农学院A110报告厅
+DESCRIPTION:农学院新年晚会三审可选日期 2026-12-28 至 12-30，
+ 地点农学院A110报告厅。具体时段待在在线表格选
+ 择后原地修改。要求：以贴近节目最终呈现效果的形
+ 式三审；需带完整服装、道具，可自行决定是否化妆；
+ 如配有音/视频，提前两天（相对于所填时段）发至 
+ 1982787353@qq.com；问题联系对应工作人员（参照二
+ 审对接名单）或私戳通知人。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天起为农学院新年晚会三审可选日期（12.28-12.30）
+END:VALARM
+END:VEVENT
 END:VCALENDAR
